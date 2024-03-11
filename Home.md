@@ -8,6 +8,7 @@ To just start the project and play with it you will need:
 ## Installation
 
 1. Clone the repository.
+2. Navigate to mercedes_task: `cd mercedes_task`.
 2. Run `docker-compose up -d`.
 3. Application will be available on http://localhost:4200
 4. Swagger API will be available on http://localhost:8080/swagger-ui/index.html
@@ -36,7 +37,7 @@ The Car Management App is an Angular-based application for managing Car configur
 
 ### Installation
 1. Clone the repository.
-2. Navigate to car-management-app: `cd car-management-app`.
+2. Navigate to mercedes_task/car-management-app: `cd mercedes_task/car-management-app`.
 3. Install dependencies: `npm install`.
 4. Start the Angular development server: `ng serve`.
 5. Application will be available on http://localhost:4200
@@ -66,7 +67,7 @@ Mercedes-KFZ is a Java-based application for managing car inventory. It provides
 
 ### Installation
 1. Clone the repository.
-2. Navigate to the `mercedes-kfz` directory.
+2. Navigate to the `mercedes_task/mercedes-kfz` directory: `cd mercedes_task/mercedes-kfz`.
 3. Build the application using Gradle: `./gradlew build`.
 4. Run the application: `java -jar build/libs/mercedes-kfz-0.0.1-SNAPSHOT.jar`.
 5. Swagger API will be available on http://localhost:8080/swagger-ui/index.html
