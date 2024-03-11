@@ -57,7 +57,7 @@ Mercedes-KFZ is a Java-based application for managing car inventory. It provides
 - Gradle
 
 ## Features
-- Add CRUD endpoint to manage car configurations
+- CRUD endpoints to manage car configurations
 - User login and registration
 
 ## Getting Started
